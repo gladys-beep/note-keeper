@@ -136,7 +136,7 @@ Scan QR Code menggunakan aplikasi Expo Go pada HP untuk menjalankan NoteKeeper.
 
 - **GitHub Repository:** https://github.com/gladys-beep/note-keeper.git
 - **Expo Snack:** https://snack.expo.dev/@gladys_expo/note-keeper
-- **Google Docs TP24:** [Masukkan link Google Docs kamu]
+- **Google Docs TP24:** https://docs.google.com/document/d/1j5jPOZj4k5VWwnBRFGgC4UzvvVoE-b0YhaL7A56hwEY/edit?usp=sharing
 
 ---
 
