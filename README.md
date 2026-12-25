@@ -164,4 +164,4 @@ Dengan mekanisme tersebut, data catatan tetap tersedia meskipun aplikasi ditutup
 
 ---
 
-**NoteKeeper — Aplikasi pencatat sederhana dengan penyimpanan permanen.**
+**NoteKeeper - Aplikasi pencatat sederhana dengan penyimpanan permanen.**
