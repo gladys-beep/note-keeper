@@ -40,17 +40,27 @@ Fitur Level 2 yang dipilih dan diimplementasikan:
 ## 📱 Screenshot Aplikasi
 
 ### 1. Tampilan Daftar Catatan
-![Tampilan Daftar Catatan](screenshots/daftar-catatan.jpg)
+<img width="590" height="1280" alt="daftarcatatan" src="https://github.com/user-attachments/assets/dda4b725-ac11-485c-a6e1-e5cb20a65e29" />
+<img width="590" height="1280" alt="daftarcatatan2" src="https://github.com/user-attachments/assets/8f3659cc-b223-4b19-af66-5c58b5027a03" />
 
 ### 2. Fitur Level 2
-![Fitur Level 2](screenshots/fitur-level-2.jpg)
+Dark Mode
+<img width="590" height="1280" alt="darkmode" src="https://github.com/user-attachments/assets/4a8e95d7-8f4f-4f3a-9a84-108c07e57e57" />
+
+Statistik Jumlah Catatan
+<img width="1179" height="865" alt="statistik" src="https://github.com/user-attachments/assets/91e14f69-fd3e-42b3-b84c-a12fedd708eb" />
+
+Fitur Pencarian
+<img width="590" height="1280" alt="fiturpencarian" src="https://github.com/user-attachments/assets/b4295a81-845a-4d52-a3fd-2a998279043f" />
+
+Catatan yang sudah ditandai selesai
+<img width="590" height="1280" alt="catatansudahditandai" src="https://github.com/user-attachments/assets/a2da08b9-5717-448b-85c7-8ebb8a060d99" />
 
 ### 3. Bukti Persistence - Sebelum Aplikasi Ditutup
-![Sebelum Aplikasi Ditutup](screenshots/persistence-sebelum.jpg)
+<img width="590" height="1280" alt="sebelumditutup" src="https://github.com/user-attachments/assets/7a1160f6-bd11-4a69-bafd-186c3130a014" />
 
 ### 4. Bukti Persistence - Setelah Aplikasi Dibuka Kembali
-![Setelah Aplikasi Dibuka Kembali](screenshots/persistence-sesudah.jpg)
-
+<img width="590" height="1280" alt="setelahdibuka" src="https://github.com/user-attachments/assets/d75e75d2-e20f-48da-82c1-fe4f8ece0f69" />
 ## 🚀 Cara Menjalankan Aplikasi
 
 1. Clone repository:
@@ -79,11 +89,12 @@ Fitur Level 2 yang dipilih dan diimplementasikan:
 
 5. Scan QR Code menggunakan aplikasi Expo Go di HP.
 
-## 🔗 Expo Snack
+## 🔗 Link Expo Snack
 
-Coba aplikasi NoteKeeper secara langsung melalui Expo Snack:
+https://snack.expo.dev/@gladys_expo/note-keeper
 
-[Klik di sini untuk membuka NoteKeeper di Expo Snack](LINK_EXPO_SNACK_KAMU)
+## 🔗 Link Google Docs TP24
+----
 
 ## 💾 Penyimpanan Data
 
@@ -96,6 +107,6 @@ Aplikasi menggunakan AsyncStorage untuk menyimpan data catatan secara lokal.
 
 ## 👨‍💻 Developer
 
-Nama: [Nama Lengkap]  
-NIM: [NIM]  
-Mata Kuliah: [Nama Mata Kuliah]
+Nama: Gladys Huang 
+NIM: 253303620001
+Mata Kuliah: Pemrograman Mobile (Java Berbasis Android)
