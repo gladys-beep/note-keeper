@@ -1,112 +1,167 @@
-
 # 📝 NoteKeeper
 
-NoteKeeper adalah aplikasi pencatat sederhana berbasis React Native Expo yang memungkinkan pengguna membuat, melihat, mengubah status, dan menghapus catatan. Aplikasi ini menggunakan AsyncStorage untuk menyimpan data secara lokal sehingga catatan tetap tersedia meskipun aplikasi ditutup dan dibuka kembali.
+**NoteKeeper** adalah aplikasi pencatat sederhana berbasis **React Native Expo**. Aplikasi ini memungkinkan pengguna untuk membuat, melihat, menandai, dan menghapus catatan dengan mudah.
+
+NoteKeeper menggunakan **AsyncStorage** untuk menyimpan data secara lokal sehingga catatan tetap tersimpan meskipun aplikasi ditutup dan dibuka kembali.
+
+---
 
 ## ✨ Fitur Aplikasi
 
-### Level 1 - Fitur Wajib
+### Level 1 — Fitur Wajib
+
 - **Create:** Menambahkan catatan baru.
-- **Read:** Menampilkan daftar catatan menggunakan FlatList.
+- **Read:** Menampilkan daftar catatan menggunakan `FlatList`.
 - **Update:** Mengubah status catatan menjadi selesai atau belum selesai.
-- **Delete:** Menghapus satu catatan atau seluruh catatan.
-- **Persistence:** Menyimpan data menggunakan AsyncStorage.
-- Validasi agar catatan tidak boleh kosong.
+- **Delete:** Menghapus satu catatan maupun seluruh catatan.
+- **Persistence:** Menyimpan data secara lokal menggunakan AsyncStorage.
+- **Validasi Input:** Mencegah pengguna menambahkan catatan kosong.
 
-### Level 2 - Fitur Tambahan
+### Level 2 — Fitur Tambahan
 
-Fitur Level 2 yang dipilih dan diimplementasikan:
+Fitur tambahan yang berhasil diimplementasikan:
 
-- [x] **Toggle Complete:** Menandai catatan sebagai selesai.
+- [x] **Toggle Complete:** Menandai catatan sebagai selesai atau belum selesai.
 - [x] **Search:** Mencari catatan berdasarkan teks.
-- [x] **Saved Statistics:** Menampilkan total catatan dibuat dan jumlah catatan selesai.
-- [x] **Dark Mode:** Mengubah tampilan terang dan gelap serta menyimpan pilihan tema.
-- [x] **Delete Confirmation:** Konfirmasi sebelum menghapus catatan.
+- [x] **Saved Statistics:** Menampilkan total catatan yang pernah dibuat, jumlah catatan saat ini, dan jumlah catatan selesai.
+- [x] **Dark Mode:** Mengubah tampilan aplikasi menjadi mode gelap atau terang serta menyimpan pilihan tema.
+- [x] **Delete Confirmation:** Menampilkan konfirmasi sebelum catatan dihapus.
 
-### Level 3 - Fitur Bonus
-- **Kategori / Tag:** Catatan dapat dikelompokkan ke kategori Kuliah, Pribadi, Pekerjaan, dan Lainnya.
+### Level 3 — Fitur Bonus
+
+- **Kategori / Tag:** Mengelompokkan catatan ke dalam kategori Kuliah, Pribadi, Pekerjaan, dan Lainnya.
 - **Timestamp:** Menampilkan tanggal dan waktu pembuatan catatan.
-- **Sorting:** Mengurutkan catatan berdasarkan Terbaru, A-Z, dan Selesai.
+- **Sorting:** Mengurutkan atau menyaring catatan berdasarkan Terbaru, A-Z, dan Selesai.
 
-## 🛠️ Tech Stack
+---
 
-- React Native
-- Expo
-- JavaScript
-- AsyncStorage
-- React Native FlatList
-- Expo Go
+## 🛠️ Teknologi yang Digunakan
+
+| Teknologi | Kegunaan |
+|---|---|
+| React Native | Membangun antarmuka aplikasi |
+| Expo | Menjalankan dan mengembangkan aplikasi |
+| JavaScript | Bahasa pemrograman |
+| AsyncStorage | Penyimpanan data lokal |
+| FlatList | Menampilkan daftar catatan |
+| Expo Go | Menguji aplikasi pada perangkat HP |
+
+---
 
 ## 📱 Screenshot Aplikasi
 
 ### 1. Tampilan Daftar Catatan
-<img width="590" height="1280" alt="daftarcatatan" src="https://github.com/user-attachments/assets/dda4b725-ac11-485c-a6e1-e5cb20a65e29" />
-<img width="590" height="1280" alt="daftarcatatan2" src="https://github.com/user-attachments/assets/8f3659cc-b223-4b19-af66-5c58b5027a03" />
 
-### 2. Fitur Level 2
-- Dark Mode
-<img width="590" height="1280" alt="darkmode" src="https://github.com/user-attachments/assets/4a8e95d7-8f4f-4f3a-9a84-108c07e57e57" />
+Berikut merupakan tampilan halaman utama dan daftar catatan yang tersimpan.
 
-- Statistik Jumlah Catatan
-<img width="1179" height="865" alt="statistik" src="https://github.com/user-attachments/assets/91e14f69-fd3e-42b3-b84c-a12fedd708eb" />
+![Daftar Catatan](https://github.com/user-attachments/assets/dda4b725-ac11-485c-a6e1-e5cb20a65e29)
 
-- Fitur Pencarian
-<img width="590" height="1280" alt="fiturpencarian" src="https://github.com/user-attachments/assets/b4295a81-845a-4d52-a3fd-2a998279043f" />
+![Daftar Catatan](https://github.com/user-attachments/assets/8f3659cc-b223-4b19-af66-5c58b5027a03)
 
-- Catatan yang sudah ditandai selesai
-<img width="590" height="1280" alt="catatansudahditandai" src="https://github.com/user-attachments/assets/a2da08b9-5717-448b-85c7-8ebb8a060d99" />
+### 2. Implementasi Fitur Level 2
 
-### 3. Bukti Persistence - Sebelum Aplikasi Ditutup
-<img width="590" height="1280" alt="sebelumditutup" src="https://github.com/user-attachments/assets/7a1160f6-bd11-4a69-bafd-186c3130a014" />
+**a. Dark Mode**
 
-### 4. Bukti Persistence - Setelah Aplikasi Dibuka Kembali
-<img width="590" height="1280" alt="setelahdibuka" src="https://github.com/user-attachments/assets/d75e75d2-e20f-48da-82c1-fe4f8ece0f69" />
+Pengguna dapat mengubah tampilan aplikasi menjadi mode gelap.
+
+![Dark Mode](https://github.com/user-attachments/assets/4a8e95d7-8f4f-4f3a-9a84-108c07e57e57)
+
+**b. Statistik Catatan**
+
+Aplikasi menampilkan jumlah catatan yang pernah dibuat, jumlah catatan saat ini, dan jumlah catatan yang telah selesai.
+
+![Statistik Catatan](https://github.com/user-attachments/assets/91e14f69-fd3e-42b3-b84c-a12fedd708eb)
+
+**c. Fitur Pencarian**
+
+Pengguna dapat mencari catatan berdasarkan kata atau teks.
+
+![Fitur Pencarian](https://github.com/user-attachments/assets/b4295a81-845a-4d52-a3fd-2a998279043f)
+
+**d. Toggle Complete**
+
+Pengguna dapat menandai catatan sebagai selesai.
+
+![Catatan Selesai](https://github.com/user-attachments/assets/a2da08b9-5717-448b-85c7-8ebb8a060d99)
+
+### 3. Bukti Persistence — Sebelum Aplikasi Ditutup
+
+Screenshot menunjukkan tiga catatan yang tersimpan sebelum aplikasi ditutup.
+
+![Persistence Sebelum](https://github.com/user-attachments/assets/7a1160f6-bd11-4a69-bafd-186c3130a014)
+
+### 4. Bukti Persistence — Setelah Aplikasi Dibuka Kembali
+
+Setelah aplikasi ditutup dan dibuka kembali, catatan yang sebelumnya disimpan tetap tersedia.
+
+![Persistence Sesudah](https://github.com/user-attachments/assets/d75e75d2-e20f-48da-82c1-fe4f8ece0f69)
+
+---
+
 ## 🚀 Cara Menjalankan Aplikasi
 
-1. Clone repository:
+Ikuti langkah-langkah berikut untuk menjalankan NoteKeeper:
 
-   ```bash
-   git clone https://github.com/USERNAME/NoteKeeper.git
-   ```
+**1. Clone repository**
 
-2. Masuk ke folder project:
+```bash
+git clone https://github.com/USERNAME/NoteKeeper.git
+```
 
-   ```bash
-   cd NoteKeeper
-   ```
+**2. Masuk ke folder project**
 
-3. Install dependencies:
+```bash
+cd NoteKeeper
+```
 
-   ```bash
-   npm install
-   ```
+**3. Install dependencies**
 
-4. Jalankan aplikasi:
+```bash
+npm install
+```
 
-   ```bash
-   npx expo start
-   ```
+**4. Jalankan aplikasi**
 
-5. Scan QR Code menggunakan aplikasi Expo Go di HP.
+```bash
+npx expo start
+```
 
-## 🔗 Link Expo Snack
+**5. Buka aplikasi**
 
-https://snack.expo.dev/@gladys_expo/note-keeper
+Scan QR Code menggunakan aplikasi Expo Go pada HP untuk menjalankan NoteKeeper.
 
-## 🔗 Link Google Docs TP24
-----
+---
+
+## 🔗 Link Project
+
+- **GitHub Repository:** [Masukkan link repository GitHub kamu]
+- **Expo Snack:** https://snack.expo.dev/@gladys_expo/note-keeper
+- **Google Docs TP24:** [Masukkan link Google Docs kamu]
+
+---
 
 ## 💾 Penyimpanan Data
 
-Aplikasi menggunakan AsyncStorage untuk menyimpan data catatan secara lokal.
+NoteKeeper menggunakan **AsyncStorage** sebagai media penyimpanan data lokal.
 
-- Data catatan disimpan dalam format JSON.
-- `JSON.stringify()` digunakan untuk mengubah array catatan menjadi string.
-- `JSON.parse()` digunakan untuk membaca kembali data dari storage.
-- `useEffect()` digunakan untuk memuat data ketika aplikasi pertama kali dibuka.
+Mekanisme penyimpanan yang digunakan:
+
+- `JSON.stringify()` untuk mengubah data catatan berbentuk array menjadi string JSON sebelum disimpan.
+- `JSON.parse()` untuk mengubah string JSON menjadi data kembali ketika dibaca.
+- `useEffect()` untuk memuat data dari AsyncStorage ketika aplikasi pertama kali dibuka.
+
+Dengan mekanisme tersebut, data catatan tetap tersedia meskipun aplikasi ditutup dan dibuka kembali.
+
+---
 
 ## 👨‍💻 Developer
 
-Nama: Gladys Huang 
-NIM: 253303620001
-Mata Kuliah: Pemrograman Mobile (Java Berbasis Android)
+| Informasi | Keterangan |
+|---|---|
+| Nama | Gladys Huang |
+| NIM | 253303620001 |
+| Mata Kuliah | Pemrograman Mobile (Java Berbasis Android) |
+
+---
+
+**NoteKeeper — Aplikasi pencatat sederhana dengan penyimpanan permanen.**
