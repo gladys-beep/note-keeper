@@ -44,16 +44,16 @@ Fitur Level 2 yang dipilih dan diimplementasikan:
 <img width="590" height="1280" alt="daftarcatatan2" src="https://github.com/user-attachments/assets/8f3659cc-b223-4b19-af66-5c58b5027a03" />
 
 ### 2. Fitur Level 2
-Dark Mode
+- Dark Mode
 <img width="590" height="1280" alt="darkmode" src="https://github.com/user-attachments/assets/4a8e95d7-8f4f-4f3a-9a84-108c07e57e57" />
 
-Statistik Jumlah Catatan
+- Statistik Jumlah Catatan
 <img width="1179" height="865" alt="statistik" src="https://github.com/user-attachments/assets/91e14f69-fd3e-42b3-b84c-a12fedd708eb" />
 
-Fitur Pencarian
+- Fitur Pencarian
 <img width="590" height="1280" alt="fiturpencarian" src="https://github.com/user-attachments/assets/b4295a81-845a-4d52-a3fd-2a998279043f" />
 
-Catatan yang sudah ditandai selesai
+- Catatan yang sudah ditandai selesai
 <img width="590" height="1280" alt="catatansudahditandai" src="https://github.com/user-attachments/assets/a2da08b9-5717-448b-85c7-8ebb8a060d99" />
 
 ### 3. Bukti Persistence - Sebelum Aplikasi Ditutup
